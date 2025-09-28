@@ -14,9 +14,9 @@ const values = [
     description: 'Lightning-fast analytics that don\'t slow down your website. Real-time insights delivered instantly.'
   },
   {
-    icon: '🌍',
-    title: 'Open Source',
-    description: 'Transparency through open source. Our code is available for everyone to inspect, contribute to, and trust.'
+    icon: '💰',
+    title: 'Free Forever',
+    description: 'Completely free analytics platform. No hidden costs, no premium tiers - just powerful analytics for everyone.'
   },
   {
     icon: '🎯',
@@ -25,8 +25,8 @@ const values = [
   },
   {
     icon: '🤝',
-    title: 'Community',
-    description: 'Built by developers, for developers. We listen to our community and evolve based on real needs.'
+    title: 'Support',
+    description: 'Dedicated support team ready to help. We listen to our users and evolve based on real needs.'
   },
   {
     icon: '🚀',
@@ -37,28 +37,16 @@ const values = [
 
 const team = [
   {
-    name: 'Alex Johnson',
+    name: 'Tariq',
     role: 'Founder & CEO',
-    description: 'Former Google Analytics engineer with 10+ years in data analytics and privacy technology.',
+    description: 'Visionary leader with extensive experience in analytics and data privacy. Passionate about making analytics accessible to everyone.',
     image: '👨‍💻'
   },
   {
-    name: 'Sarah Chen',
-    role: 'CTO',
-    description: 'Full-stack developer and privacy advocate. Previously led engineering teams at privacy-focused startups.',
-    image: '👩‍💻'
-  },
-  {
-    name: 'Marcus Rodriguez',
-    role: 'Head of Product',
-    description: 'Product strategist with expertise in user experience and analytics tools. Former PM at major SaaS companies.',
-    image: '👨‍🎨'
-  },
-  {
-    name: 'Emma Thompson',
-    role: 'Head of Growth',
-    description: 'Marketing and growth expert focused on ethical, privacy-respecting user acquisition strategies.',
-    image: '👩‍💼'
+    name: 'Emmanuel',
+    role: 'Manager',
+    description: 'Operations and strategy expert ensuring smooth delivery of our analytics platform. Focused on user experience and customer success.',
+    image: '👨‍💼'
   }
 ];
 
@@ -70,8 +58,8 @@ const milestones = [
   },
   {
     year: '2022',
-    title: 'Open Source',
-    description: 'Released our core analytics engine as open source, gaining community trust and contributions.'
+    title: 'Free Platform',
+    description: 'Launched our completely free analytics platform, making powerful insights accessible to everyone.'
   },
   {
     year: '2023',
@@ -286,7 +274,7 @@ export default function AboutPage() {
             Meet Our Team
           </h2>
           
-          <Grid columns={{ xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(4, 1fr)' }} gap="4">
+          <Grid columns={{ xs: '1fr', sm: 'repeat(2, 1fr)' }} gap="4">
             {team.map((member, index) => (
               <div 
                 key={index}

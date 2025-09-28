@@ -1,0 +1,110 @@
+
+> oravo@1.0.0 dev
+> next dev -p 12000 -H 0.0.0.0
+
+   ▲ Next.js 15.3.4
+   - Local:        http://localhost:12000
+   - Network:      http://0.0.0.0:12000
+
+ ✓ Starting...
+ ⚠ Invalid next.config.mjs options detected: 
+ ⚠     Unrecognized key(s) in object: 'allowedHosts' at "experimental"
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+ ✓ Ready in 1455ms
+ ⚠ Found a change in next.config.mjs. Restarting the server to apply the changes...
+   ▲ Next.js 15.3.4
+   - Local:        http://localhost:12000
+   - Network:      http://0.0.0.0:12000
+
+ ✓ Starting...
+ ✓ Ready in 1424ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.5s (1304 modules)
+ GET / 200 in 6169ms
+ ⚠ Cross origin request detected from work-1-tzmkctpwmctuwfqk.prod-runtime.all-hands.dev to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ○ Compiling /contact ...
+ ✓ Compiled /contact in 547ms (1051 modules)
+ GET /contact 200 in 894ms
+ GET / 200 in 137ms
+ GET / 200 in 82ms
+ GET / 200 in 90ms
+ GET /contact 200 in 125ms
+ ○ Compiling /features ...
+ ✓ Compiled /features in 608ms (1059 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /features 200 in 1004ms
+ GET / 200 in 103ms
+ GET / 200 in 78ms
+ GET / 200 in 79ms
+ GET / 200 in 78ms
+ GET / 200 in 417ms
+ GET / 200 in 111ms
+ GET / 200 in 82ms
+ GET / 200 in 81ms
+ GET / 200 in 78ms
+ GET / 200 in 77ms
+ GET / 200 in 76ms
+ GET / 200 in 90ms
+ GET / 200 in 87ms
+ GET / 200 in 66ms
+ GET / 200 in 67ms
+ GET / 200 in 64ms
+ GET / 200 in 62ms
+ ○ Compiling /about ...
+ ✓ Compiled /about in 711ms (1067 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /about 200 in 1021ms
+ GET / 200 in 109ms
+ GET / 200 in 85ms
+ GET / 200 in 82ms
+ GET / 200 in 80ms
+ GET / 200 in 77ms
+ GET / 200 in 76ms
+ GET / 200 in 63ms
+ GET / 200 in 66ms
+ GET / 200 in 84ms
+ ○ Compiling /support ...
+ ✓ Compiled /support in 608ms (1075 modules)
+ GET /support 200 in 904ms
+ GET / 200 in 87ms
+ GET / 200 in 70ms
+ GET / 200 in 98ms
+ ○ Compiling /privacy ...
+ ✓ Compiled /privacy in 1830ms (1101 modules)
+ GET /privacy 200 in 2164ms
+ GET / 200 in 151ms
+ GET / 200 in 83ms
+ ✓ Compiled /terms in 444ms (1100 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /terms 200 in 739ms
+ GET / 200 in 98ms
+ GET / 200 in 95ms
+ GET / 200 in 74ms
+ GET / 200 in 80ms
+ GET / 200 in 85ms
+ GET / 200 in 83ms
+ GET / 200 in 93ms
+ GET / 200 in 92ms
+ GET / 200 in 88ms
+ GET / 200 in 78ms
+ GET / 200 in 81ms
+ GET / 200 in 91ms
+ GET / 200 in 69ms
+ GET / 200 in 67ms
+ GET /contact 200 in 106ms
+ GET /features 200 in 120ms
+ GET / 200 in 65ms
+ GET / 200 in 65ms
+ GET / 200 in 63ms
+ GET / 200 in 67ms
+ GET / 200 in 65ms
+ GET / 200 in 63ms
+ GET / 200 in 65ms
+ GET / 200 in 67ms
+ GET / 200 in 64ms
+ GET / 200 in 88ms
+ GET / 200 in 63ms
+ GET / 200 in 70ms
+ GET / 200 in 62ms
+ GET / 200 in 72ms

@@ -33,29 +33,55 @@ export default function ContactForm() {
 
   return (
     <Form onSubmit={handleSubmit} style={{ width: '100%' }}>
-      <FormField label="Full name" name="name" rules={{ required: 'Required' }}>
-        <TextField placeholder="John Smith" style={{ width: '100%' }} />
-      </FormField>
-      <FormField label="Work email" name="email" rules={{ required: 'Required' }}>
-        <TextField placeholder="john@company.com" style={{ width: '100%' }} />
-      </FormField>
-      <FormField label="Title" name="title">
-        <TextField placeholder="Software Engineer" style={{ width: '100%' }} />
-      </FormField>
-      <FormField label="Company" name="company">
-        <TextField placeholder="Company, Inc." style={{ width: '100%' }} />
-      </FormField>
-      <FormField label="Company size" name="size">
-        <Select placeholder="Select a value" items={items} style={{ width: '100%' }} />
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '1rem', marginBottom: '1rem' }}>
+        <FormField label="Full name" name="name" rules={{ required: 'Required' }}>
+          <TextField placeholder="John Smith" style={{ width: '100%', padding: '0.75rem', borderRadius: '8px' }} />
+        </FormField>
+        <FormField label="Work email" name="email" rules={{ required: 'Required' }}>
+          <TextField placeholder="john@company.com" style={{ width: '100%', padding: '0.75rem', borderRadius: '8px' }} />
+        </FormField>
+      </div>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '1rem', marginBottom: '1rem' }}>
+        <FormField label="Title" name="title">
+          <TextField placeholder="Software Engineer" style={{ width: '100%', padding: '0.75rem', borderRadius: '8px' }} />
+        </FormField>
+        <FormField label="Company" name="company">
+          <TextField placeholder="Company, Inc." style={{ width: '100%', padding: '0.75rem', borderRadius: '8px' }} />
+        </FormField>
+      </div>
+      <FormField label="Company size" name="size" style={{ marginBottom: '1rem' }}>
+        <Select placeholder="Select company size" items={items} style={{ width: '100%', padding: '0.75rem', borderRadius: '8px' }} />
       </FormField>
       <FormField
         label="Tell us about your use case"
         name="comment"
         rules={{ required: 'Required' }}
+        style={{ marginBottom: '2rem' }}
       >
-        <TextArea style={{ height: 300, width: '100%', maxWidth: 400 }} />
+        <TextArea 
+          placeholder="Describe your analytics needs, current challenges, or any specific questions you have..."
+          style={{ 
+            height: 120, 
+            width: '100%', 
+            padding: '0.75rem', 
+            borderRadius: '8px',
+            resize: 'vertical',
+            minHeight: '120px'
+          }} 
+        />
       </FormField>
-      <FormSubmitButton variant="primary">Submit</FormSubmitButton>
+      <FormSubmitButton 
+        variant="primary" 
+        style={{ 
+          width: '100%', 
+          padding: '0.875rem 2rem', 
+          fontSize: '1rem', 
+          fontWeight: '600',
+          borderRadius: '8px'
+        }}
+      >
+        Send Message
+      </FormSubmitButton>
     </Form>
   );
 }
