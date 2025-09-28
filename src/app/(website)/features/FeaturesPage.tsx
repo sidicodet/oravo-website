@@ -331,7 +331,7 @@ export default function FeaturesPage() {
 
               {/* Features Grid */}
               <Grid 
-                columns={{ xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)' }} 
+                columns={{ xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)', xl: 'repeat(4, 1fr)' }} 
                 gap="4"
                 style={{ marginBottom: sectionIndex < items.length - 1 ? '4rem' : '2rem' }}
               >
@@ -341,38 +341,47 @@ export default function FeaturesPage() {
                     style={{
                       background: 'var(--glass-bg)',
                       border: '1px solid var(--glass-border)',
-                      borderRadius: '12px',
-                      padding: '1.5rem',
+                      borderRadius: '16px',
+                      padding: '2rem',
                       backdropFilter: 'blur(10px)',
                       boxShadow: 'var(--shadow-soft)',
-                      transition: 'all 0.15s ease',
-                      cursor: 'pointer'
+                      transition: 'all 0.2s ease',
+                      cursor: 'pointer',
+                      height: '100%',
+                      display: 'flex',
+                      flexDirection: 'column'
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.transform = 'translateY(-2px)';
+                      e.currentTarget.style.transform = 'translateY(-4px)';
                       e.currentTarget.style.boxShadow = 'var(--shadow-medium)';
+                      e.currentTarget.style.borderColor = 'var(--color-accent)';
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.transform = 'translateY(0)';
                       e.currentTarget.style.boxShadow = 'var(--shadow-soft)';
+                      e.currentTarget.style.borderColor = 'var(--glass-border)';
                     }}
                   >
                     <Row gap="3" alignItems="center" style={{ marginBottom: '1rem' }}>
                       <div style={{
-                        padding: '0.5rem',
-                        background: 'var(--hover-bg)',
-                        borderRadius: '8px',
+                        padding: '0.75rem',
+                        background: 'linear-gradient(135deg, var(--color-accent), var(--color-accent-dark, #4f46e5))',
+                        borderRadius: '12px',
                         display: 'flex',
                         alignItems: 'center',
-                        justifyContent: 'center'
+                        justifyContent: 'center',
+                        color: 'white',
+                        minWidth: '48px',
+                        minHeight: '48px'
                       }}>
                         <Icon size="md">{item.icon}</Icon>
                       </div>
                       <h3 style={{ 
-                        fontSize: '1.1rem', 
-                        fontWeight: '600', 
+                        fontSize: '1.2rem', 
+                        fontWeight: '700', 
                         margin: 0,
-                        color: 'var(--color-text)'
+                        color: 'var(--color-text)',
+                        flex: 1
                       }}>
                         {item.title}
                       </h3>
@@ -380,8 +389,8 @@ export default function FeaturesPage() {
                     {item.description.map((text, textIndex) => (
                       <p key={textIndex} style={{ 
                         color: 'var(--color-text-muted)', 
-                        fontSize: '0.95rem',
-                        lineHeight: '1.5',
+                        fontSize: '1rem',
+                        lineHeight: '1.6',
                         margin: textIndex === 0 ? '0' : '0.5rem 0 0 0'
                       }}>
                         {text}
@@ -471,7 +480,7 @@ export default function FeaturesPage() {
                 e.currentTarget.style.transform = 'translateY(0)';
               }}
             >
-              View Documentation
+              Get Support
             </a>
           </Row>
         </div>

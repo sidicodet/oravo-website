@@ -20,7 +20,7 @@ const items = [
     username: '@_maoosi',
     quote: [
       `Umami (@umami_software) is my new go-to platform for analytics!`,
-      `Fantastic open source product, privacy-focused, and they just released the most attractive pricing model out there for hosted analytics!`,
+      `Fantastic free product, privacy-focused, and they offer the most attractive pricing model out there for hosted analytics!`,
     ],
   },
   {
@@ -28,7 +28,7 @@ const items = [
     username: '@Pauline_Cx',
     quote: [
       `Umami should deserve more visibility`,
-      `It's open source, GDPR compliant, and better than Google Analytics`,
+      `It's completely free, GDPR compliant, and better than Google Analytics`,
 
       `Install it on @vercel, host database on @supabase and you have a complete analytics solution for your apps, for FREE.`,
     ],
@@ -67,8 +67,8 @@ export default function Quotes() {
     <div className={styles.container}>
       <TextBlock size="lg" align="center">
         <header>Connect</header>
-        <h2>Join our community</h2>
-        <p>Come share your Umami experience with our vibrant community of users and developers.</p>
+        <h2>Join our users</h2>
+        <p>Come share your Oravo experience with our growing community of satisfied users.</p>
       </TextBlock>
       <Row justifyContent="center" padding="6">
         <SocialMedia size="lg" />

@@ -160,31 +160,12 @@ export default function SupportPage() {
             transition: 'all 0.15s ease',
             textAlign: 'center'
           }}>
-            <div style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>📚</div>
+            <div style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>⚡</div>
             <h3 style={{ fontSize: '1.25rem', fontWeight: '600', marginBottom: '0.75rem', color: '#000' }}>
-              Documentation
+              Features
             </h3>
             <p style={{ color: '#555', fontSize: '0.95rem', lineHeight: 1.5 }}>
-              Comprehensive guides and API reference
-            </p>
-          </div>
-
-          <div style={{
-            background: 'var(--glass-bg)',
-            backdropFilter: 'blur(10px)',
-            border: '1px solid var(--glass-border)',
-            borderRadius: '16px',
-            padding: '2rem',
-            boxShadow: 'var(--shadow-soft)',
-            transition: 'all 0.15s ease',
-            textAlign: 'center'
-          }}>
-            <div style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>💬</div>
-            <h3 style={{ fontSize: '1.25rem', fontWeight: '600', marginBottom: '0.75rem', color: '#000' }}>
-              Community
-            </h3>
-            <p style={{ color: '#555', fontSize: '0.95rem', lineHeight: 1.5 }}>
-              Join our community for tips and discussions
+              Explore all the powerful analytics features
             </p>
           </div>
         </div>
